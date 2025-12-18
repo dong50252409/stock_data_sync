@@ -1,5 +1,5 @@
 {
   "source_dir": "",
   "target_dir": "",
-  "allow_patterns": "^stock*"
+  "allow_patterns": "stock*"
 }
